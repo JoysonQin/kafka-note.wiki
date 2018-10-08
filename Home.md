@@ -1,5 +1,6 @@
 Welcome to the kafka-note wiki!
 
+
 kafka分布式消息队列：
 
 1.概念（宏观描述）
@@ -63,5 +64,4 @@ kafka分布式消息队列：
 		offset初始化问题：1手动seek，2请求server集群告知
 		生成request请求，并返回结果。
 	消费确认：手动 VS 自动
-		
 		
